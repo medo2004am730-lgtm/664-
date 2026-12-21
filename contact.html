@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>مطعم البندقية | الطلب والتواصل</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <script src="script.js?v=2" defer></script>
+</head>
+<body>
+
+<header>
+    <a class="brand" href="index.html">
+        <b>VENICE</b>
+        <span>مطعم البندقية</span>
+    </a>
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">القائمة والمطعم</a>
+        <a class="active" href="contact.html">الطلب والتواصل</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-intro">
+        <h1>قسيمة الطلب</h1>
+        <p>اختر وجبتك المفضلة</p>
+    </section>
+
+    <section class="section checkout">
+        <form id="orderForm">
+            <h2>تفاصيل الوجبة</h2>
+
+            <label for="meal">اختر الوجبة</label>
+            <select id="meal" required>
+                <option value="burger">برغر اللحم</option>
+                <option value="pizza">بيتزا البندقية</option>
+                <option value="shawarma">شاورما الدجاج</option>
+                <option value="quzi">قوزي عراقي</option>
+            </select>
+
+            <label for="quantity">الكمية</label>
+            <input id="quantity" type="number" min="1" max="20" value="1" required>
+
+            <label for="customer">اسم الزبون</label>
+            <input id="customer" type="text" required>
+
+            <label for="address">عنوان الزبون</label>
+            <input id="address" type="text" placeholder="أدخل العنوان" required>
+
+            <label for="phone">رقم هاتف الزبون</label>
+            <input id="phone" type="tel" placeholder="07700000000"
+                   pattern="[0-9]{11}" maxlength="11" required>
+
+            <label for="method">نوع الطلب</label>
+            <select id="method">
+                <option>داخل المطعم</option>
+                <option>سفري</option>
+                <option>توصيل تجريبي</option>
+            </select>
+
+            <div class="bill total">
+                <span>السعر الكلي</span>
+                <strong id="total">7,000 د.ع</strong>
+            </div>
+
+            <button class="button" type="submit">تأكيد الطلب</button>
+            <p class="note">طلب تجريبي، لا تدخل بيانات شخصية حقيقية.</p>
+            <div id="receipt" role="status" hidden></div>
+        </form>
+
+        <aside class="contact-info">
+            <h2>مطعم البندقية</h2>
+            <p>محافظة بابل - الحلة - شارع 40</p>
+        </aside>
+    </section>
+</main>
+
+<footer>VENICE - مشروع تصميم ويب جامعي</footer>
+
+</body>
+</html>
+HTML
